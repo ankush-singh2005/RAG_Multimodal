@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>VideoRAG - Multimodal Video Intelligence Platform</title>
+    <meta name="description" content="Advanced multimodal RAG system for video content with visual understanding, audio transcription, and intelligent search capabilities." />
+    <style>
+      @keyframes slideIn {
+        from { opacity: 0; transform: translateY(20px); }
+        to { opacity: 1; transform: translateY(0); }
+      }
+      
+      .animate-in {
+        animation: slideIn 0.3s ease-out;
+      }
+      
+      .slide-in-from-bottom-4 {
+        animation-delay: 0.1s;
+      }
+      
+      @media (prefers-reduced-motion: reduce) {
+        .animate-in {
+          animation: none;
+        }
+      }
+      
+      .line-clamp-2 {
+        display: -webkit-box;
+        -webkit-line-clamp: 2;
+        -webkit-box-orient: vertical;
+        overflow: hidden;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
